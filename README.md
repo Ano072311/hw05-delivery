@@ -16,7 +16,7 @@ ReferenceError: isMember is not defined
 
 ## გასწორება: ცვლადის სახელში ასო აკლდა.
 
-```text 
+
 Node.js v26.14.0
 PS C:\Users\User\Desktop\10x-js\hw-5-delivery> 
 
